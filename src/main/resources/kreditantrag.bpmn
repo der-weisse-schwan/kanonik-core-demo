@@ -26,7 +26,7 @@
       <bpmn:extensionElements><zeebe:taskDefinition type="io.camunda:http-json:1"/></bpmn:extensionElements>
     </bpmn:serviceTask>
     <bpmn:serviceTask id="Benachrichtigen" name="Kunden benachrichtigen">
-      <bpmn:extensionElements><zeebe:taskDefinition type="notify-customer"/></bpmn:extensionElements>
+      <bpmn:extensionElements><zeebe:taskDefinition type="notify-client"/></bpmn:extensionElements>
     </bpmn:serviceTask>
     <bpmn:serviceTask id="Archivieren" name="Antrag archivieren">
       <bpmn:extensionElements><zeebe:taskDefinition type="archive-application"/></bpmn:extensionElements>
