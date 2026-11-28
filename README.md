@@ -12,7 +12,7 @@ The workflow is all it takes:
 
 ```yaml
 - uses: actions/checkout@v5
-- uses: der-weisse-schwan/kanonik-core@v0.4.1
+- uses: der-weisse-schwan/kanonik-core@v0.4.2
 ```
 
 | File | What |
